@@ -1,0 +1,15 @@
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: fb-lb-svc
+  labels:
+    app: facebook
+spec:
+  type: LoadBalancer
+  ports:
+    - port: 80  # outside exposing for load balancer #
+      targetPort: 8080 #container/app port#
+      protocol: TCP
+  selector:
+    app: facebook
