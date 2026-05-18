@@ -21,4 +21,4 @@ spec:
     spec:
       containers:
         - name: fb-pod-cont
-          image: jenkins/jenkins:lts
+          image: navidocker0710/navidockerrepo:py_image
